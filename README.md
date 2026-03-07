@@ -1,3 +1,0 @@
-# SENAIFLIX
-
-ADD CLONE
