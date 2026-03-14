@@ -101,7 +101,7 @@ function Home() {
           <MovieList>
             {filtrar(series).map(serie => (
               <Movie key={serie.id}>
-                <Link to={`/details/serie/${serie.id}`}>
+                <Link to={`/details/tv/${serie.id}`}>
                   <img src={`${img_path}${serie.poster_path}`} alt={serie.title} />
                 </Link>
                 <span>{serie.title}</span>
